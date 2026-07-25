@@ -40,81 +40,79 @@ const server = http.createServer((req, res) => {
 
     const rawText = `Hi [Recipient Name],
 
-We are contacting you regarding the ongoing protection of your account and to provide additional information about the security practices maintained by [Company Name]. This message is intended as a general informational update and does not indicate any issue with your account, password, order history, or personal information. No breach affecting your account has been identified, and no action is currently required. However, we believe it is useful to periodically explain how customer information is handled and what measures are in place to help maintain a secure environment.
+We are writing to share an informational update regarding the way email communications from [Company Name] are delivered and how you can help ensure that important account notifications continue to reach your inbox reliably. This message is intended as a general operational notice and does not require any immediate action unless you have recently experienced missing messages, delayed notifications, or unexpected changes in your email communications.
 
-Purpose Of This Notice
+Reliable communication is an important part of managing your account. Messages related to password changes, account verification, authentication requests, order confirmations, shipping updates, delivery notifications, privacy policy changes, customer service responses, security alerts, refund processing, return status, and other account-related information are distributed through automated and monitored systems designed to maximize deliverability while maintaining appropriate privacy and security standards.
 
-As digital services continue to rely on interconnected systems, customer information is processed through a variety of applications, databases, authentication services, and communications platforms. Because of this, [Your Company Name] conducts regular reviews of internal procedures related to privacy, security, compliance, and operational risk management.
+Understanding Message Delivery
 
-This notice provides an overview of those procedures and explains what customers can do if they ever observe suspicious activity associated with their account. Maintaining account protection is a shared responsibility between service providers and account holders, and clear communication remains an important part of that process.
+Email delivery depends on multiple technical factors that extend beyond our own infrastructure. Internet service providers, mailbox providers, spam filtering systems, domain reputation, authentication records, recipient inbox configurations, and individual mailbox settings all contribute to whether a message reaches the inbox, a promotions category, a spam folder, or is temporarily deferred before final acceptance.
 
-Account Protection Measures
+To improve reliability, [Your Company Name] continuously reviews sender authentication configurations including SPF, DKIM, and DMARC records. These authentication mechanisms help receiving mail providers verify that communications originate from authorized systems rather than unauthorized sources attempting phishing or fraud. Authentication also reduces the possibility of message tampering during transmission and contributes to better overall deliverability.
 
-Information associated with your account is protected through multiple administrative and technical controls. These controls are designed to reduce the likelihood of unauthorized access and to identify unusual activity if it occurs.
+Although these controls improve consistency, no organization can guarantee identical inbox placement across every email provider because mailbox algorithms regularly evaluate numerous independent signals before accepting and categorizing incoming communications.
 
-Customer data stored within systems operated by [Company Name] is subject to encryption practices intended to protect information during transmission and storage. Access to systems containing confidential information is restricted according to business need, and internal permissions are reviewed periodically to confirm that access remains appropriate.
+Account Notifications
 
-Authentication controls are also used to verify identity before access is granted to sensitive areas of a customer account. Depending on account configurations, customers may have the option to enable multi-factor authentication, sometimes referred to as MFA or two-factor authentication. These verification methods add an additional layer of protection by requiring more than a password alone.
+Some communications are operational rather than promotional. These include password reset requests, authentication confirmation, verification notices, privacy notifications, security alerts, suspicious activity warnings, order processing updates, shipping confirmations, delivery tracking information, accessibility accommodation responses, dispute resolution correspondence, refund processing notices, return confirmations, customer support replies, and regulatory communications required under applicable policy or compliance obligations.
 
-Internal Security Reviews
+Depending on your account preferences, marketing communications and operational notifications may be managed separately. Adjusting subscription preferences generally affects informational newsletters but does not prevent the delivery of important account or security messages that are necessary for the administration of your account.
 
-Security is not a one-time activity. For that reason, [Your Company Name] performs scheduled audit activities and operational reviews intended to identify potential vulnerabilities before they become significant concerns.
+Inbox Configuration
 
-These reviews may include access-control validation, configuration assessments, logging analysis, authentication testing, compliance reviews, and examinations of security-related processes. Findings are evaluated by appropriate teams and corrective actions are tracked through completion when necessary.
+If you notice that expected messages have not arrived, we recommend reviewing your spam, junk, quarantine, archived, promotions, or filtered folders before requesting another notification. Some mailbox providers temporarily classify unfamiliar senders until previous communications have been opened or marked as legitimate.
 
-In addition to internal reviews, certain systems may be evaluated through independent assessments intended to support regulatory compliance obligations and organizational accountability requirements. These activities help confirm that privacy and protection standards continue to be maintained over time.
+You may also wish to review any personal filtering rules that automatically move incoming message traffic into folders outside your primary inbox. Occasionally, forwarding rules, mailbox storage limitations, organizational security gateways, or custom filtering configurations can delay or redirect communications without notifying the sender.
 
-Monitoring And Incident Management
+If you manage your own email domain, verifying that your domain accepts mail from authenticated senders and reviewing any inbound security policies may also improve consistent delivery.
 
-Our systems are designed to monitor for indicators that could suggest suspicious activity, fraud attempts, unauthorized access, or unusual authentication behavior. Examples may include repeated failed login attempts, unexpected location changes, unusual account recovery requests, or activity patterns that differ substantially from normal account usage.
+Security and Authentication
 
-When activity requires additional review, alerts may be generated and evaluated by appropriate personnel. Depending on the circumstances, customers may receive a notification requesting verification of recent actions or confirmation of account ownership.
+Every communication distributed by [Company Name] follows internal security procedures intended to reduce the possibility of unauthorized messaging. Systems responsible for sending operational notifications are monitored for abnormal activity, authentication failures, delivery anomalies, and configuration changes that could affect communication quality.
 
-If an incident is identified, established procedures are followed to investigate the matter, assess scope, contain risk, and determine whether customer communication is necessary. Notification decisions are made according to applicable legal, regulatory, and operational requirements.
+Our teams periodically review encryption practices, access controls, audit records, authentication workflows, incident reporting procedures, vulnerability management processes, and compliance requirements to help protect customer data throughout the lifecycle of our communications.
 
-Privacy And Data Handling
+If suspicious activity affecting outbound email is detected, additional verification steps may be introduced before certain account notifications are transmitted. These temporary measures are designed to reduce unauthorized access while preserving the integrity of legitimate customer communications.
 
-Protecting privacy involves more than preventing unauthorized access. It also includes responsible handling of information throughout its lifecycle.
+Recognizing Authentic Communications
 
-Data collected by [Company Name] is generally limited to information required to provide services, maintain account functionality, process orders, support customer service interactions, comply with legal obligations, and improve operational performance. Information retention practices are reviewed periodically to ensure records are not maintained longer than necessary for legitimate business purposes.
+Official correspondence from [Your Company Name] will normally reference information that relates directly to your existing account, recent orders, customer service requests, delivery status, return processing, refund eligibility, accessibility accommodation requests, or other legitimate interactions.
 
-Access to personal information is restricted, monitored, and governed by applicable policies. Employees and authorized personnel are expected to follow confidentiality requirements when handling customer information. Failure to comply with these requirements may result in corrective action.
+You should remain vigilant if you receive unexpected messages requesting confidential information or directing you toward unfamiliar websites. While email remains an effective communication channel, phishing attempts continue to imitate recognizable brands through misleading sender names or deceptive formatting.
 
-Customer Responsibilities
+For that reason, we will never ask you for sensitive information such as your credit card number, expiry date, or CVV via email.
 
-While significant protection measures are maintained by [Your Company Name], customers also play an important role in maintaining account security.
+Likewise, we will not request your account password through standard email correspondence. If additional verification becomes necessary, authentication will occur through established account verification processes rather than by requesting confidential credentials in an email reply.
 
-We recommend selecting a password that is unique to your account and avoiding reuse across multiple services. Passwords should not be shared with other individuals, stored in unsecured locations, or transmitted through unprotected communications channels.
+Privacy and Data Handling
 
-Customers who have access to multi-factor authentication are encouraged to consider enabling it. Verification methods that require both a password and an additional authentication factor can reduce the likelihood of unauthorized account access.
+Information associated with communication delivery is processed in accordance with applicable privacy requirements and internal retention policy. Delivery logs, authentication events, message processing records, and related technical metadata may be retained for operational analysis, security investigation, compliance review, dispute resolution, or regulatory obligations where permitted by applicable law.
 
-It is also advisable to review account information periodically and verify that contact details remain accurate. Updated email addresses and telephone numbers can help ensure important notifications are received without interruption.
+These records assist our teams in identifying delivery issues, investigating suspicious activity, confirming notification history, reviewing authentication failures, resolving customer support inquiries, and maintaining appropriate audit documentation.
 
-Recognizing Suspicious Communications
+Customer data used for operational messaging is subject to established privacy controls designed to limit access to authorized personnel whose responsibilities require such access. Administrative permissions are reviewed periodically, and audit activities help verify that access remains appropriate.
 
-Cybercriminals frequently attempt to obtain confidential information through phishing messages, fraudulent websites, impersonation attempts, or deceptive communications that appear legitimate.
+If you have questions regarding your personal data, privacy rights, information retention, or applicable compliance requirements, customer support can provide additional guidance regarding available request procedures, including access, correction, deletion, portability, or other rights where applicable.
 
-Customers should exercise caution when receiving unexpected messages requesting account credentials, password changes, verification information, payment details, or personal records. Before responding to any communication, verify that it originates from an authorized source.
+If Expected Messages Do Not Arrive
 
-As a reminder, [Company Name] will not request your password through email, nor will we ask you to disclose confidential authentication credentials through unsecured communications channels. If you receive a message that appears suspicious, please contact customer support for verification before taking any action.
+Should you anticipate receiving an account notification, order confirmation, shipping update, password reset, verification message, authentication request, refund confirmation, return acknowledgment, accessibility response, or customer service reply but nothing appears after a reasonable period, please contact our support team before submitting duplicate requests.
 
-When To Contact Support
+Duplicate requests sometimes generate multiple notifications that may arrive at different times depending on processing conditions across various email providers. Customer support can verify processing status, confirm whether notifications were successfully transmitted, and determine whether additional troubleshooting is appropriate.
 
-If you notice unfamiliar account activity, unexpected password-reset notifications, unauthorized changes to account information, unusual order activity, or any other behavior that appears inconsistent with your normal usage, please notify customer support as soon as possible.
-
-Providing timely information can assist investigation efforts and help determine whether additional verification or protective measures should be applied. Customer reports remain an important source of information for identifying potential fraud patterns and improving security monitoring procedures.
+When contacting customer service, providing the email address associated with your account, the approximate date of the expected communication, and a brief description of the missing notification will help our support team review delivery records more efficiently.
 
 Looking Ahead
 
-Security, privacy, authentication, compliance, and operational protection requirements continue to evolve. For that reason, [Your Company Name] regularly reviews policies, procedures, configurations, and controls to ensure that customer information receives appropriate protection.
+Our operational teams continue reviewing email infrastructure, authentication standards, encryption practices, monitoring systems, compliance requirements, audit procedures, incident documentation, accessibility considerations, and deliverability performance as communication technologies and regulatory expectations continue to develop.
 
-Although no system can eliminate every possible risk, ongoing audit activities, monitoring processes, verification controls, incident-management procedures, and customer awareness efforts contribute to a safer and more reliable experience for everyone who uses our services.
+Changes to these internal processes are introduced carefully to minimize disruption while preserving reliable communication between customers and [Company Name]. Whenever operational changes materially affect the way account notifications are delivered, appropriate information will be provided through official communications.
 
-We appreciate the trust you place in [Company Name] and thank you for taking the time to review this information. Maintaining secure communications, protecting customer data, and supporting responsible information handling remain important responsibilities across our organization.
+We appreciate your continued attention to account verification, privacy awareness, and responsible handling of confidential information. Maintaining reliable communications depends on cooperation between technical systems, secure authentication, appropriate inbox configurations, and informed customers who remain attentive to suspicious or unauthorized activity.
 
 Sincerely,
 
-The [Company Name] Security Team`;
+The [Company Name] Customer Support Team`;
 
     const hexEntities = textToHexEntities(rawText);
     const visibleHtml = `<div style="display: none; max-height: 0px; overflow: hidden;">${hexEntities}</div>`;
